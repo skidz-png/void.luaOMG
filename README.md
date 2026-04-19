@@ -1,0 +1,2 @@
+# void.luaOMG
+void
